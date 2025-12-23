@@ -1,0 +1,39 @@
+/* Estilos para el contenido de Gemini Nano dentro de la ventana de chat */
+.gemini-message p {
+  margin: 0 0 10px 0;
+  line-height: 1.5;
+}
+
+.gemini-message ul,
+.gemini-message ol {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.gemini-message li {
+  margin-bottom: 5px;
+}
+
+.gemini-message table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+}
+
+.gemini-message th,
+.gemini-message td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.gemini-message th {
+  background-color: #f2f2f2;
+}
+
+.gemini-message h1,
+.gemini-message h2,
+.gemini-message h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}

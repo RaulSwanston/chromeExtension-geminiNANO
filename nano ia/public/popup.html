@@ -1,0 +1,33 @@
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <link rel="stylesheet" href="../src/styles/popup.css">
+      </head>
+      <body>
+        <div class="container">
+          <header>
+            <h1>Gemini Nano</h1>
+          </header>
+          <div id="pro-feature" class="pro-tag">
+            <span>__MSG_upgrade__</span>
+          </div>
+          <div id="chat-window">
+            <div id="messages"></div>
+          </div>
+          <div id="pre-questions" class="pre-questions">
+            </div>
+          <div class="input-container">
+            <input type="text" id="chat-input" placeholder="__MSG_chatPlaceholder__">
+            <button id="send-btn">
+              <img src="icons/send.svg" alt="__MSG_ask__">
+            </button>
+          </div>
+          <div class="footer">
+            <button id="download-btn" class="footer-btn">__MSG_download__</button>
+            <button id="settings-btn" class="footer-btn">__MSG_settings__</button>
+          </div>
+        </div>
+        <script src="../src/popup.js"></script>
+        <script src="../src/background.js"></script>
+      </body>
+    </html>

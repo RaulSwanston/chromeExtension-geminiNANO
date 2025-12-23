@@ -1,0 +1,23 @@
+{
+  "extensionName": {
+    "message": "Gemini Nano Pro"
+  },
+  "extensionDescription": {
+    "message": "Una extensión de Chrome para analizar y chatear sobre el contenido de la web con Gemini Nano."
+  },
+  "chatPlaceholder": {
+    "message": "Haz una pregunta sobre el contenido..."
+  },
+  "ask": {
+    "message": "Preguntar"
+  },
+  "download": {
+    "message": "Descargar respuestas"
+  },
+  "settings": {
+    "message": "Configuración"
+  },
+  "upgrade": {
+    "message": "Activar suscripción"
+  }
+}
